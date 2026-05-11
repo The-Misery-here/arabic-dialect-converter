@@ -26,10 +26,9 @@ The **Arabic Dialect Converter** is an intelligent AI-powered system that conver
 
 ## Model Used
 
-This project uses a pre-trained transformer model from entity["company","Hugging Face","AI model hosting platform"]:
+This project uses a pre-trained transformer model from Hugging Face:
 
-* **Model Name:** Murhaf/AraT5-MSAizer
-* **Model Link:** [https://huggingface.co/Murhaf/AraT5-MSAizer](https://huggingface.co/Murhaf/AraT5-MSAizer)
+https://huggingface.co/Murhaf/AraT5-MSAizer
 
 This model is a fine-tuned version of T5 designed specifically for Arabic dialect-to-MSA conversion tasks.
 
