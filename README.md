@@ -53,7 +53,7 @@ This model is a fine-tuned version of T5 designed specifically for Arabic dialec
 ### Clone the repository
 
 ```bash
-git clone https://github.com/your-username/arabic-dialect-converter.git
+git clone https://github.com/The-Misery-here/arabic-dialect-converter.git
 cd arabic-dialect-converter
 ```
 
